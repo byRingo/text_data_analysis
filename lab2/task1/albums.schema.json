@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "title": "Music albums collection",
+  "type": "object",
+  "required": ["albums"],
+  "properties": {
+    "albums": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "genres",
+          "artists",
+          "releaseDate",
+          "ageRating",
+          "tracks"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "genres": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "artists": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "releaseDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "ageRating": {
+            "type": "string",
+            "enum": ["0+", "6+", "12+", "16+", "18+"]
+          },
+          "tracks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["number", "title", "duration"],
+              "properties": {
+                "number": { "type": "integer", "minimum": 1 },
+                "title": { "type": "string" },
+                "duration": {
+                  "type": "string",
+                  "pattern": "^\\d{2}:\\d{2}$"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

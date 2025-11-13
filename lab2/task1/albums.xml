@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE musicCollection SYSTEM "albums.dtd">
+<musicCollection>
+  <album id="a1">
+    <title>Midnight City Lights</title>
+    <genres>
+      <genre>Synthwave</genre>
+      <genre>Electronic</genre>
+    </genres>
+    <artists>
+      <artist>Neon Skyline</artist>
+    </artists>
+    <releaseDate>2015-06-12</releaseDate>
+    <ageRating>12+</ageRating>
+    <tracks>
+      <track number="1">
+        <title>Neon Dreams</title>
+        <duration>03:45</duration>
+      </track>
+      <track number="2">
+        <title>City Drive</title>
+        <duration>04:10</duration>
+      </track>
+      <track number="3">
+        <title>Last Train Home</title>
+        <duration>05:02</duration>
+      </track>
+    </tracks>
+  </album>
+
+  <album id="a2">
+    <title>Acoustic Stories</title>
+    <genres>
+      <genre>Acoustic</genre>
+      <genre>Folk</genre>
+    </genres>
+    <artists>
+      <artist>River &amp; Wood</artist>
+    </artists>
+    <releaseDate>2019-03-21</releaseDate>
+    <ageRating>0+</ageRating>
+    <tracks>
+      <track number="1">
+        <title>Morning Dew</title>
+        <duration>02:58</duration>
+      </track>
+      <track number="2">
+        <title>Old Bridge</title>
+        <duration>03:40</duration>
+      </track>
+      <track number="3">
+        <title>Campfire Stories</title>
+        <duration>04:05</duration>
+      </track>
+    </tracks>
+  </album>
+
+  <album id="a3">
+    <title>Dark Pulse</title>
+    <genres>
+      <genre>Metal</genre>
+      <genre>Industrial</genre>
+    </genres>
+    <artists>
+      <artist>Iron Machine</artist>
+      <artist>Lost Echoes</artist>
+    </artists>
+    <releaseDate>2017-11-05</releaseDate>
+    <ageRating>16+</ageRating>
+    <tracks>
+      <track number="1">
+        <title>Rusted Gears</title>
+        <duration>04:45</duration>
+      </track>
+      <track number="2">
+        <title>Broken Signal</title>
+        <duration>05:20</duration>
+      </track>
+      <track number="3">
+        <title>Dark Pulse</title>
+        <duration>06:10</duration>
+      </track>
+    </tracks>
+  </album>
+
+  <album id="a4">
+    <title>Chill Vibes Only</title>
+    <genres>
+      <genre>Lo-fi</genre>
+      <genre>Hip-Hop</genre>
+    </genres>
+    <artists>
+      <artist>Lazy Sunday</artist>
+    </artists>
+    <releaseDate>2021-08-30</releaseDate>
+    <ageRating>6+</ageRating>
+    <tracks>
+      <track number="1">
+        <title>Window Rain</title>
+        <duration>02:25</duration>
+      </track>
+      <track number="2">
+        <title>Notebook Doodles</title>
+        <duration>03:02</duration>
+      </track>
+      <track number="3">
+        <title>Coffee Break</title>
+        <duration>02:50</duration>
+      </track>
+    </tracks>
+  </album>
+
+  <album id="a5">
+    <title>Symphony of Time</title>
+    <genres>
+      <genre>Classical</genre>
+      <genre>Orchestral</genre>
+    </genres>
+    <artists>
+      <artist>European Philharmonic Orchestra</artist>
+    </artists>
+    <releaseDate>2010-01-15</releaseDate>
+    <ageRating>0+</ageRating>
+    <tracks>
+      <track number="1">
+        <title>Overture of Dawn</title>
+        <duration>07:30</duration>
+      </track>
+      <track number="2">
+        <title>Waltz of Seasons</title>
+        <duration>05:55</duration>
+      </track>
+      <track number="3">
+        <title>Finale: Echoes of Time</title>
+        <duration>09:10</duration>
+      </track>
+    </tracks>
+  </album>
+</musicCollection>

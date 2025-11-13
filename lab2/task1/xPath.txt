@@ -1,0 +1,97 @@
+XPath Query: /musicCollection/album[genres/genre = 'Metal']
+
+[Line 58] album: 
+    Dark Pulse
+    
+      Metal
+      Industrial
+    
+    
+      Iron Machine
+      Lost Echoes
+    
+    2017-11-05
+    16+
+    
+      
+        Rusted Gears
+        04:45
+      
+      
+        Broken Signal
+        05:20
+      
+      
+        Dark Pulse
+        06:10
+      
+
+XPath Query: /musicCollection/album[artists/artist = 'Neon Skyline']/genres/genre
+
+[Line 7] genre: Synthwave
+[Line 8] genre: Electronic
+
+
+XPath Query: /musicCollection/album[   tracks/track[     (number(substring-before(duration, ':')) * 60 +      number(substring-after(duration, ':'))) > 300   ] ]/title
+
+[Line 5] title: Midnight City Lights
+[Line 59] title: Dark Pulse
+[Line 114] title: Symphony of Time
+
+
+
+XPath Query: (/musicCollection/album/tracks/track)[position() <= 10]
+
+[Line 16] track: 
+        Neon Dreams
+        03:45
+      
+[Line 20] track: 
+        City Drive
+        04:10
+      
+[Line 24] track: 
+        Last Train Home
+        05:02
+      
+[Line 43] track: 
+        Morning Dew
+        02:58
+      
+[Line 47] track: 
+        Old Bridge
+        03:40
+      
+[Line 51] track: 
+        Campfire Stories
+        04:05
+      
+[Line 71] track: 
+        Rusted Gears
+        04:45
+      
+[Line 75] track: 
+        Broken Signal
+        05:20
+      
+[Line 79] track: 
+        Dark Pulse
+        06:10
+      
+[Line 98] track: 
+        Window Rain
+        02:25
+      
+
+
+
+XPath Query: /musicCollection/album[count(tracks/track) >= 3]/tracks/track[position() = 3]/title
+
+[Line 25] title: Last Train Home
+[Line 52] title: Campfire Stories
+[Line 80] title: Dark Pulse
+[Line 107] title: Coffee Break
+[Line 134] title: Finale: Echoes of Time
+
+
+

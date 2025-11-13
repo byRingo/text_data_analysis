@@ -1,0 +1,9 @@
+$.albums[?('Metal' in @.genres)]
+
+$.albums[?('Neon Skyline' in @.artists)].genres[*]
+
+$.albums[?(@.tracks[*].duration > '05:00')]
+
+$.albums[*].tracks[*]
+
+$.albums[?(@.tracks.length >= 3)]

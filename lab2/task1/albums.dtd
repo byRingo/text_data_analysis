@@ -1,0 +1,24 @@
+<!ELEMENT musicCollection (album+)>
+
+<!ELEMENT album (title, genres, artists, releaseDate, ageRating, tracks)>
+<!ATTLIST album
+          id ID #REQUIRED>
+
+<!ELEMENT title (#PCDATA)>
+
+<!ELEMENT genres (genre+)>
+<!ELEMENT genre (#PCDATA)>
+
+<!ELEMENT artists (artist+)>
+<!ELEMENT artist (#PCDATA)>
+
+<!ELEMENT releaseDate (#PCDATA)>
+<!ELEMENT ageRating (#PCDATA)>
+
+<!ELEMENT tracks (track+)>
+<!ELEMENT track (title, duration)>
+<!ATTLIST track
+          number CDATA #IMPLIED>
+
+<!ELEMENT duration (#PCDATA)>
+

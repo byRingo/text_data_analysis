@@ -1,0 +1,49 @@
+{
+  "albums": [
+    {
+      "id": "a1",
+      "title": "Midnight City Lights",
+      "genres": ["Synthwave", "Electronic"],
+      "artists": ["Neon Skyline"],
+      "releaseDate": "2015-06-12",
+      "ageRating": "12+",
+      "tracks": [{"number": 1, "title": "Neon Dreams", "duration": "03:45"}, {"number": 2, "title": "City Drive", "duration": "04:10"}, {"number": 3, "title": "Last Train Home", "duration": "05:02"}]
+    },
+    {
+      "id": "a2",
+      "title": "Acoustic Stories",
+      "genres": ["Acoustic", "Folk"],
+      "artists": ["River & Wood"],
+      "releaseDate": "2019-03-21",
+      "ageRating": "0+",
+      "tracks": [{"number": 1, "title": "Morning Dew", "duration": "02:58"}, {"number": 2, "title": "Old Bridge", "duration": "03:40"}, {"number": 3, "title": "Campfire Stories", "duration": "04:05"}]
+    },
+    {
+      "id": "a3",
+      "title": "Dark Pulse",
+      "genres": ["Metal", "Industrial"],
+      "artists": ["Iron Machine", "Lost Echoes"],
+      "releaseDate": "2017-11-05",
+      "ageRating": "16+",
+      "tracks": [{"number": 1, "title": "Rusted Gears", "duration": "04:45"}, {"number": 2, "title": "Broken Signal", "duration": "05:20"}, {"number": 3, "title": "Dark Pulse", "duration": "06:10"}]
+    },
+    {
+      "id": "a4",
+      "title": "Chill Vibes Only",
+      "genres": ["Lo-fi", "Hip-Hop"],
+      "artists": ["Lazy Sunday"],
+      "releaseDate": "2021-08-30",
+      "ageRating": "6+",
+      "tracks": [{"number": 1, "title": "Window Rain", "duration": "02:25"}, {"number": 2, "title": "Notebook Doodles", "duration": "03:02"}, {"number": 3, "title": "Coffee Break", "duration": "02:50"}]
+    },
+    {
+      "id": "a5",
+      "title": "Symphony of Time",
+      "genres": ["Classical", "Orchestral"],
+      "artists": ["European Philharmonic Orchestra"],
+      "releaseDate": "2010-01-15",
+      "ageRating": "0+",
+      "tracks": [{"number": 1, "title": "Overture of Dawn", "duration": "07:30"}, {"number": 2, "title": "Waltz of Seasons", "duration": "05:55"}, {"number": 3, "title": "Finale: Echoes of Time", "duration": "09:10"}]
+    }
+  ]
+}
