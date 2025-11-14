@@ -4,7 +4,6 @@ from collections import Counter
 
 API_URL = "https://api.hh.ru/vacancies"
 
-# примитивный список русских стоп-слов (можно расширить)
 STOP_WORDS = {
     "и", "в", "во", "на", "но", "не", "для", "от", "до", "по", "с", "со", "к",
     "над", "под", "из", "или", "а", "о", "об", "обо", "что", "это", "как",
@@ -16,7 +15,6 @@ STOP_WORDS = {
 
 def tokenize(text: str):
     text = text.lower()
-    # оставляем только буквы/цифры и пробел
     text = re.sub(r"[^a-zа-я0-9]+", " ", text)
     tokens = [t for t in text.split() if t and t not in STOP_WORDS and len(t) > 2]
     return tokens
@@ -63,5 +61,4 @@ def task_c_ngrams(n=2, top_k=50):
 
 
 if __name__ == "__main__":
-    # биграммы навыков
     task_c_ngrams(n=2, top_k=50)

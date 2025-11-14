@@ -2,7 +2,6 @@ import requests
 
 API_URL = "https://api.hh.ru/vacancies"
 
-# Перевод в рубли (примерные коэффициенты, можешь поправить под задание)
 CURRENCY_TO_RUB = {
     "RUR": 1.0,
     "RUB": 1.0,

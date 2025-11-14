@@ -3,7 +3,6 @@ from time import sleep
 
 API_URL = "https://api.hh.ru/vacancies"
 
-# из задания a)
 CURRENCY_TO_RUB = {
     "RUR": 1.0,
     "RUB": 1.0,
@@ -54,7 +53,7 @@ def fetch_python_vacancies(area_id, pages=1, per_page=50):
     all_items = []
     for page in range(pages):
         params = {
-            "text": "python разработчик",  # можно просто "python"
+            "text": "python разработчик", 
             "area": area_id,
             "per_page": per_page,
             "page": page,
@@ -62,7 +61,6 @@ def fetch_python_vacancies(area_id, pages=1, per_page=50):
         resp = requests.get(API_URL, params=params)
         data = resp.json()
         all_items.extend(data.get("items", []))
-        # небольшая пауза, чтобы HH не забанил
         sleep(0.3)
     return all_items
 
@@ -82,7 +80,7 @@ def task_b_compare_cities():
     results = {}
     for city_name, area_id in CITIES.items():
         print(f"Собираю вакансии для: {city_name}")
-        items = fetch_python_vacancies(area_id, pages=2, per_page=50)  # можно увеличить pages
+        items = fetch_python_vacancies(area_id, pages=2, per_page=50) 
         avg = calc_avg_salary_from_items(items)
         results[city_name] = avg
     print("\nСредние зарплаты Python-разработчиков (в рублях):")
